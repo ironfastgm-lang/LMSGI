@@ -7,6 +7,7 @@
     --color-acento: #f3961c;
     --color-texto: #ffffff;
     --color-fondo-about: #f9f4f4;
+    --color-fondo-menu: #252525;
 }
 
 * {
@@ -275,4 +276,62 @@ body {
         width: min(320px, 100%);
         height: min(320px, 100vw);
     }
+}
+
+/* ===== OUR MENU ===== */
+.menu {
+    background-color: var(--color-fondo-menu);
+    color: var(--color-texto);
+    padding: 80px 0 100px;
+}
+
+.menu h2 {
+    margin-bottom: 50px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.menu-cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 280px;
+    padding: 10px 20px 24px;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.card:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    transform: translateY(-8px);
+}
+
+.card img {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 16px 0 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.card p {
+    max-width: 280px;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
 }
