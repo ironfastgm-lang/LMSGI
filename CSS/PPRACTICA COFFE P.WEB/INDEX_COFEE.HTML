@@ -14,8 +14,8 @@
                 <li><a href="#">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#menu">Menu</a></li>
-                <li><a href="#">Gallery</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
 
@@ -26,7 +26,7 @@
                 <p class="description">Welcome to our coffee paradise, where every bean tells a story and every cup sparks joy.</p>
                 <div class="hero-buttons">
                     <a class="btn" href="#">Order Now</a>
-                    <a class="btn" href="#">Contact us</a>
+                    <a class="btn" href="#contact">Contact us</a>
                 </div>
             </div>
             <div class="hero-image">
@@ -70,6 +70,60 @@
                     <h3>Refreshments</h3>
                     <p>Fruit and icy refreshing drink to make you feel refresh.</p>
                 </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="imagenes/gallery-1.jpg" alt="A steaming cup of coffee on a wooden table">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="imagenes/gallery-2.jpg" alt="Breakfast with eggs, sausages and fresh vegetables">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="imagenes/gallery-3.jpg" alt="Colorful fruit smoothies served in glasses">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="imagenes/gallery-4.jpg" alt="Breakfast tray with eggs and toast">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="imagenes/gallery-5.jpg" alt="Grilled wraps served with vegetables">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="imagenes/gallery-6.jpg" alt="Coffee and a croissant on a wooden table">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact us</h2>
+            <div class="contact-container">
+                <address class="contact-details">
+                    <p>123 Campsite Avenue. Wilderness, CA 98765</p>
+                    <p><a href="tel:958303030">958303030</a></p>
+                    <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                    <p>Sunday: Closed</p>
+                    <p><a href="https://www.ieszaidinvergeles.org" target="_blank" rel="noopener noreferrer">www.ieszaidinvergeles.org</a></p>
+                </address>
+
+                <form class="contact-form" action="#" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Your message" required></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
             </div>
         </div>
     </section>
