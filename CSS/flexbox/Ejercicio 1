@@ -5,7 +5,8 @@
 <title>Ejercicio Flexbox</title>
 <style>
 .contenedor {
-display: flex 
+/* Las cajas ahora se colocan en fila porque display: flex activa Flexbox y su dirección predeterminada es row. */
+display: flex;
 border: 3px solid #333;
 padding: 10px;
 min-height: 300px;
